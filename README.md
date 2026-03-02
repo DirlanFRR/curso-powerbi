@@ -1,5 +1,7 @@
 # 📦 Logística e Análise de Dados — Power BI
 
+## 🔗 [Acesse o Relatório Online](https://app.powerbi.com/view?r=eyJrIjoiYzgyNjU4YzQtOGM0ZC00MmQwLWFhMTMtMGQxYmU3NzdlNTc3IiwidCI6Ijk0MDc0NzExLTc1MmMtNDA5My04M2ZiLTIzMGJhMzJlMTVhMSJ9)
+
 Dashboard desenvolvido em Power BI para análise de KPIs logísticos, com foco em **custos operacionais**, **entregas** e **pedidos**. O relatório permite monitorar a performance da operação de forma visual e interativa, com filtros por ano, mês e filial.
 
 ---
